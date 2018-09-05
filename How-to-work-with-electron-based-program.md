@@ -24,6 +24,7 @@ _module.exports = { testUSBInit, setDetectCallback };_
 
 A callback should be set and szDevName will be passed to it for connecting device for PAEW_InitContextWithDevName in EOSTXSign.
 
+To get the address, we can reference the code in test.js. Function GetAddress. It is basically the same process flow as signTX but only get address.  Device is also automatically connected in this function.
  
 
 
